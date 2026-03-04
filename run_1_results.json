@@ -1,0 +1,278 @@
+{
+  "success": false,
+  "totalSuites": 1,
+  "passedSuites": 0,
+  "failedSuites": 1,
+  "totalTests": 40,
+  "passed": 36,
+  "failed": 4,
+  "skipped": 0,
+  "pending": 0,
+  "duration": 641,
+  "runtimeErrors": [],
+  "testFileResults": [
+    {
+      "file": "/home/sujeet/automation-engine/repo_workspace/session_ef42b7a632047df8/ms/src/index.auto.test.js",
+      "status": "failed",
+      "duration": 533,
+      "tests": [
+        {
+          "name": "src/index.ts ms should parse a string with milliseconds",
+          "status": "passed",
+          "duration": 3,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts ms should parse a string with seconds",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts ms should parse a string with minutes",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts ms should parse a string with hours",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts ms should parse a string with days",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts ms should parse a string with weeks",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts ms should parse a string with years",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts ms should parse a string with different units",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts ms should parse a string with spaces",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts ms should format a number to a string",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts ms should format a number to a string with long option",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts ms should throw an error if value is not a string or number",
+          "status": "failed",
+          "duration": 1,
+          "failureMessages": [
+            "TypeError: expect(...).toThrowError is not a function\n    at Object.toThrowError (/home/sujeet/automation-engine/repo_workspace/session_ef42b7a632047df8/ms/src/index.auto.test.js:55:30)    at new Promise (<anonymous>)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_ef42b7a632047df8/ms/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "src/index.ts parse should parse a string with milliseconds",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parse should parse a string with seconds",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parse should parse a string with minutes",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parse should parse a string with hours",
+          "status": "passed",
+          "duration": 0,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parse should parse a string with days",
+          "status": "passed",
+          "duration": 0,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parse should parse a string with weeks",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parse should parse a string with years",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parse should parse a string with different units",
+          "status": "passed",
+          "duration": 0,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parse should parse a string with spaces",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parse should return NaN if the string can't be parsed",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parse should throw an error if the string is empty",
+          "status": "failed",
+          "duration": 0,
+          "failureMessages": [
+            "TypeError: expect(...).toThrowError is not a function\n    at Object.toThrowError (/home/sujeet/automation-engine/repo_workspace/session_ef42b7a632047df8/ms/src/index.auto.test.js:101:31)    at new Promise (<anonymous>)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_ef42b7a632047df8/ms/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "src/index.ts parse should throw an error if the string is too long",
+          "status": "failed",
+          "duration": 1,
+          "failureMessages": [
+            "TypeError: expect(...).toThrowError is not a function\n    at Object.toThrowError (/home/sujeet/automation-engine/repo_workspace/session_ef42b7a632047df8/ms/src/index.auto.test.js:105:44)    at new Promise (<anonymous>)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_ef42b7a632047df8/ms/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        },
+        {
+          "name": "src/index.ts parse should handle negative values",
+          "status": "passed",
+          "duration": 0,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parseStrict should parse a string with milliseconds",
+          "status": "passed",
+          "duration": 0,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parseStrict should parse a string with seconds",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parseStrict should parse a string with minutes",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parseStrict should parse a string with hours",
+          "status": "passed",
+          "duration": 0,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parseStrict should parse a string with days",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parseStrict should parse a string with weeks",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parseStrict should parse a string with years",
+          "status": "passed",
+          "duration": 0,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parseStrict should parse a string with different units",
+          "status": "passed",
+          "duration": 0,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parseStrict should parse a string with spaces",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts parseStrict should handle negative values",
+          "status": "passed",
+          "duration": 3,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts format should format milliseconds to a short string",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts format should format milliseconds to a long string",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts format should format milliseconds to a long string with plural",
+          "status": "passed",
+          "duration": 0,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts format should format milliseconds to a short string with plural",
+          "status": "passed",
+          "duration": 1,
+          "failureMessages": []
+        },
+        {
+          "name": "src/index.ts format should throw an error if value is not a number",
+          "status": "failed",
+          "duration": 0,
+          "failureMessages": [
+            "TypeError: expect(...).toThrowError is not a function\n    at Object.toThrowError (/home/sujeet/automation-engine/repo_workspace/session_ef42b7a632047df8/ms/src/index.auto.test.js:174:35)    at new Promise (<anonymous>)    at processTicksAndRejections (node:internal/process/task_queues:95:5)    at runTest (/home/sujeet/automation-engine/repo_workspace/session_ef42b7a632047df8/ms/node_modules/jest-runner/build/index.js:343:7)"
+          ]
+        }
+      ],
+      "errors": [
+        "● src/index.ts › ms › should throw an error if value is not a string or number\n\n    TypeError: expect(...).toThrowError is not a function\n\n      53 |     it(\"should throw an error if value is not a string or number\", () => {\n      54 |       // @ts-expect-error\n    > 55 |       expect(() => ms(null)).toThrowError();\n         |                              ^\n      56 |     });\n      57 |   });\n      58 |\n\n      at Object.toThrowError (src/index.auto.test.js:55:30)\n\n  ● src/index.ts › parse › should throw an error if the string is empty"
+      ]
+    }
+  ],
+  "coverageSummary": {
+    "available": true,
+    "note": "Coverage map present in results"
+  },
+  "rawStderr": "FAIL src/index.auto.test.js\n  src/index.ts\n    ms\n      ✓ should parse a string with milliseconds (3 ms)\n      ✓ should parse a string with seconds (1 ms)\n      ✓ should parse a string with minutes (1 ms)\n      ✓ should parse a string with hours (1 ms)\n      ✓ should parse a string with days (1 ms)\n      ✓ should parse a string with weeks (1 ms)\n      ✓ should parse a string with years (1 ms)\n      ✓ should parse a string with different units (1 ms)\n      ✓ should parse a string with spaces (1 ms)\n      ✓ should format a number to a string (1 ms)\n      ✓ should format a number to a string with long option (1 ms)\n      ✕ should throw an error if value is not a string or number (1 ms)\n    parse\n      ✓ should parse a string with milliseconds (1 ms)\n      ✓ should parse a string with seconds (1 ms)\n      ✓ should parse a string with minutes (1 ms)\n      ✓ should parse a string with hours\n      ✓ should parse a string with days\n      ✓ should parse a string with weeks (1 ms)\n      ✓ should parse a string with years (1 ms)\n      ✓ should parse a string with different units\n      ✓ should parse a string with spaces (1 ms)\n      ✓ should return NaN if the string can't be parsed (1 ms)\n      ✕ should throw an error if the string is empty\n      ✕ should throw an error if the string is too long (1 ms)\n      ✓ should handle negative values\n    parseStrict\n      ✓ should parse a string with milliseconds\n      ✓ should parse a string with seconds (1 ms)\n      ✓ should parse a string with minutes (1 ms)\n      ✓ should parse a string with hours\n      ✓ should parse a string with days (1 ms)\n      ✓ should parse a string with weeks (1 ms)\n      ✓ should parse a string with years\n      ✓ should parse a string with different units\n      ✓ should parse a string with spaces (1 ms)\n      ✓ should handle negative values (3 ms)\n    format\n      ✓ should format milliseconds to a short string (1 ms)\n      ✓ should format milliseconds to a long string (1 ms)\n      ✓ should format milliseconds to a long string with plural\n      ✓ should format milliseconds to a short string with plural (1 ms)\n      ✕ should throw an error if value is not a number\n\n  ● src/index.ts › ms › should throw an error if value is not a string or number\n\n    TypeError: expect(...).toThrowError is not a function\n\n      53 |     it(\"should throw an error if value is not a string or number\", () => {\n      54 |       // @ts-expect-error\n    > 55 |       expect(() => ms(null)).toThrowError();\n         |                              ^\n      56 |     });\n      57 |   });\n      58 |\n\n      at Object.toThrowError (src/index.auto.test.js:55:30)\n\n  ● src/index.ts › parse › should throw an error if the string is empty\n\n    TypeError: expect(...).toThrowError is not a function\n\n       99 |\n      100 |     it(\"should throw an error if the string is empty\", () => {\n    > 101 |       expect(() => parse(\"\")).toThrowError();\n          |                               ^\n      102 |     });\n      103 |\n      104 |     it(\"should throw an error if the string is too long\", () => {\n\n      at Object.toThrowError (src/index.auto.test.js:101:31)\n\n  ● src/index.ts › parse › should throw an error if the string is too long\n\n    TypeError: expect(...).toThrowError is not a function\n\n      103 |\n      104 |     it(\"should throw an error if the string is too long\", () => {\n    > 105 |       expect(() => parse(\"a\".repeat(101))).toThrowError();\n          |                                            ^\n      106 |     });\n      107 |\n      108 |     it(\"should handle negative values\", () => {\n\n      at Object.toThrowError (src/index.auto.test.js:105:44)\n\n  ● src/index.ts › format › should throw an error if value is not a number\n\n    TypeError: expect(...).toThrowError is not a function\n\n      172 |     it(\"should throw an error if value is not a number\", () => {\n      173 |       // @ts-expect-error\n    > 174 |       expect(() => format(\"abc\")).toThrowError();\n          |                                   ^\n      175 |     });\n      176 |   });\n      177 | });\n\n      at Object.toThrowError (src/index.auto.test.js:174:35)\n\nTest Suites: 1 failed, 1 total\nTests:       4 failed, 36 passed, 40 total\nSnapshots:   0 total\nTime:        0.601 s\nRan all test suites.\nTest results written to: __jest_results__.json"
+}
